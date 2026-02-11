@@ -1,0 +1,106 @@
+/* Page Centering */
+.dash-page {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 15px;
+  font-family: "Inter", sans-serif;
+  color: white;
+}
+
+/* Card */
+.id-card {
+  width: 100%;
+  max-width: 450px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 25px;
+  padding: 40px 30px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Effect for Card */
+.id-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+}
+
+/* Fade-in Animation */
+.animate-card {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Title */
+.id-title {
+  font-size: 2rem;
+  font-weight: 900;
+  margin-bottom: 30px;
+  color: #00b6ff;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3);
+}
+
+/* QR Section */
+.id-qr {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  padding: 40px 20px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+/* Hover QR Effect */
+.id-qr:hover {
+  transform: scale(1.05);
+}
+
+/* Download Button */
+.download-btn {
+  padding: 14px 20px;
+  background: linear-gradient(90deg, #00b6ff, #0056ff);
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #fff;
+  font-size: 1rem;
+  transition: transform 0.2s ease, opacity 0.2s ease, background 0.3s ease;
+}
+
+/* Hover Effect for Button */
+.download-btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+  background: linear-gradient(90deg, #0056ff, #00b6ff);
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .id-card {
+    max-width: 90%;
+    padding: 30px 20px;
+  }
+
+  .id-qr {
+    width: 100%;
+    padding: 8px;
+  }
+}

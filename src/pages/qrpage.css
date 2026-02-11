@@ -1,0 +1,81 @@
+.qrpage-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  background: #050a14;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.qrpage-card {
+  width: 100%;
+  max-width: 520px;
+  padding: 40px;
+  border-radius: 22px;
+  background: rgba(25, 30, 45, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+  color: white;
+  text-align: center;
+}
+
+.qrpage-card h1 {
+  font-size: 2rem;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.qrpage-card h1 span {
+  color: #00b6ff;
+}
+
+.qrpage-subtitle {
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.qr-area {
+  background: white;
+  display: inline-block;
+  padding: 14px;
+  border-radius: 16px;
+  margin-bottom: 18px;
+}
+
+.qr-url {
+  font-size: 0.9rem;
+  word-break: break-all;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 18px;
+}
+
+.qr-btn {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 14px;
+  background: #00b6ff;
+  color: black;
+  font-weight: 900;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.qr-btn2 {
+  width: 100%;
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 14px;
+  background: transparent;
+  color: white;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.qr-countdown {
+  margin-top: 18px;
+  color: rgba(255, 255, 255, 0.6);
+  font-weight: 600;
+}

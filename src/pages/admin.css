@@ -1,0 +1,90 @@
+.admin-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #050a14, #0a1a33);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.admin-card {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(16px);
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 0 35px rgba(0, 0, 0, 0.45);
+  color: white;
+}
+
+.admin-title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.admin-card input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.08);
+  color: #8fe3ff;
+  outline: none;
+  font-size: 15px;
+}
+
+.admin-card input::placeholder {
+  color: rgba(143, 227, 255, 0.7);
+}
+
+.admin-card button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 14px;
+  background: #00bfff;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.admin-card button:hover {
+  background: #00a6dd;
+}
+
+.admin-dashboard {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #050a14, #0a1a33);
+  padding: 40px 20px;
+  color: white;
+  text-align: center;
+}
+
+.admin-heading {
+  font-size: 30px;
+  font-weight: 800;
+  margin-bottom: 30px;
+}
+
+.admin-box {
+  max-width: 500px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 35px rgba(0, 0, 0, 0.45);
+}
+
+.admin-number {
+  font-size: 45px;
+  font-weight: 900;
+  margin-top: 10px;
+  color: #00bfff;
+}

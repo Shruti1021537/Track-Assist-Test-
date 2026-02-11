@@ -1,0 +1,120 @@
+/* Full page background */
+.userinfo-page {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #050a14, #0a1a33);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;   /* ✅ reduce padding so it fills more */
+  box-sizing: border-box;
+}
+
+/* Form Card */
+.userinfo-form {
+  width: 100%;
+  max-width: 1700px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(18px);
+  border-radius: 18px;
+  padding: 30px 28px;
+  box-shadow: 0 0 35px rgba(0, 0, 0, 0.45);
+  color: white;
+}
+
+/* Title */
+.userinfo-title {
+  font-size: 30px;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 30px;
+  color: white;
+  letter-spacing: 1px;
+}
+
+/* Each line field */
+.line-field {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+/* Label */
+.line-label {
+  min-width: 230px;
+  font-size: 17px;
+  font-weight: 700;
+  color: #66d9ff; /* ✅ LIGHT BLUE */
+}
+
+/* Inputs and textarea */
+.line-field input,
+.line-field textarea {
+  flex: 1;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.05);
+
+  color: #66d9ff; /* ✅ LIGHT BLUE TEXT */
+  font-size: 15px;
+  outline: none;
+}
+
+/* Placeholder */
+.line-field input::placeholder,
+.line-field textarea::placeholder {
+  color: rgba(102, 217, 255, 0.65);
+}
+
+/* Textarea style */
+.line-field textarea {
+  min-height: 90px;
+  resize: none;
+}
+
+/* File input */
+.line-field input[type="file"] {
+  padding: 10px;
+  cursor: pointer;
+  color: white;
+}
+
+/* Button */
+.userinfo-btn {
+  width: 100%;
+  margin-top: 26px;
+  padding: 15px;
+  font-size: 17px;
+  font-weight: 800;
+  border: none;
+  border-radius: 14px;
+  background: #00bfff;
+  color: black;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.userinfo-btn:hover {
+  background: #00a6dd;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .line-field {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .line-label {
+    min-width: auto;
+  }
+
+  .userinfo-form {
+    padding: 22px 18px;
+  }
+}
